@@ -36,7 +36,7 @@ Grand Total       16.40  15.04  18.50  36.47  21.28  20.21  22.22  28.77  22.44
 ```
 
 ## My finding
-In 2025, Cairo-Memphis had the lowest average downbound grain barge rate of 11.85 while Twin Cities had the highest at 36.05 in the same time period
+In 2025, Cairo-Memphis had the lowest average downbound grain barge rate of $11.85 per ton while Twin Cities had the highest at $36.05 per ton in the same time period
 
 ## What this data cannot show
 The data does not address the missing data from both weeks with blanks as well as incomplete years. If this is not looked at correctly, a location with limited weeks or an incomplete year could skew the data.
