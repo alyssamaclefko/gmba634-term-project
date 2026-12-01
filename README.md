@@ -1,4 +1,4 @@
-# [Your name or alias]: public datasets and the decisions they help with
+# Alyssa MacLefko: public datasets and the decisions they help with
 
 This is a class project for GMBA 634 at Gannon University. It is not paid or client work.
 
@@ -20,7 +20,7 @@ Every number in my findings is in analysis/number-trail.md, with the dataset, fi
 
 ## How I used AI
 
-[One honest sentence. Example, change it to be true: I used an LLM to explain the steps and to check my sentences against the pivot numbers I pasted. I built every pivot myself and wrote every finding myself.]
+I used an LLM to explain the steps and to check my sentences against the pivot numbers I pasted. I built every pivot myself and wrote every finding myself.
 
 ## Data notes
 
