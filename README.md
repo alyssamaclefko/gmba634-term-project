@@ -12,7 +12,7 @@ This is a class project for GMBA 634 at Gannon University. It is not paid or cli
 |---|---|---|---|
 | Grain barge shipping rates by week | US DOT Bureau of Transportation Statistics (BTS) | In 2025, Cairo-Memphis had the lowest average downbound grain barge rate of 11.85 while Twin Cities had the highest at 36.05 in the same time period | https://github.com/alyssamaclefko/gmba634-term-project/blob/main/datasets/barge-rates.md |
 | Known exploited software vulnerabilities | US Cybersecurity and Infrastructure Security Agency (CISA) | In 2025, CISA's catalog of known exploited ransomware vulnerabilities identified that Microsoft had the most with 7, Fortinet with 3 and a tie between Ivanti, SonicWall, Mitel, SAP, and Oracle with 2 for each vendor | https://github.com/alyssamaclefko/gmba634-term-project/blob/main/datasets/kev-ransomware-vendors.md |
-| Hospital quality ratings | Centers for Medicare & Medicaid Services (CMS) | [your finding sentence, copied exactly from its page] | https://github.com/alyssamaclefko/gmba634-term-project/blob/main/datasets/hospital-star-ratings.md |
+| Hospital quality ratings | Centers for Medicare & Medicaid Services (CMS) | As of November 2026, the Veterans Health Administration (VA) hospitals combine a high average rating (4.16 stars) with a large sample (112 hospitals). | https://github.com/alyssamaclefko/gmba634-term-project/blob/main/datasets/hospital-star-ratings.md |
 
 ## How to check my numbers
 
