@@ -21,7 +21,7 @@ One card per dataset I used.
 ## hospital-star-ratings
 - Publisher: Centers for Medicare & Medicaid Services (CMS)
 - Link: https://data.cms.gov/provider-data/dataset/xubh-q36u
-- Date accessed:
+- Date accessed: November 30, 2026
 - License or terms: Not confirmed. The dataset metadata has no license field, and no license text was found on the portal.
 - Repo rule: LINK ONLY
-- Rows in my file:
+- Rows in my file: 5,435
