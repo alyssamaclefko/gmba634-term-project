@@ -13,10 +13,10 @@ One card per dataset I used.
 ## kev-ransomware-vendors
 - Publisher: US Cybersecurity and Infrastructure Security Agency (CISA)
 - Link: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
-- Date accessed:
+- Date accessed: November 30, 2026
 - License or terms: CC0 (universal public domain), per the cisagov/kev-data GitHub README
 - Repo rule: LINK ONLY
-- Rows in my file:
+- Rows in my file: 1,810
 
 ## hospital-star-ratings
 - Publisher: Centers for Medicare & Medicaid Services (CMS)
